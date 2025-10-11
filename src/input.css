@@ -1,2 +1,37 @@
 @import "tailwindcss";
 
+.text {
+  @apply mt-14 text-[50px] sm:text-[50px] md:text-[30px] lg:text-[40px] text-white font-bold;
+  -webkit-text-stroke: 1px black;
+  color: white;
+}
+
+.text2 {
+  @apply mt-15 text-[50px] sm:text-[50px] md:text-[27px] lg:text-[30px] text-white font-bold;
+  -webkit-text-stroke: 1px black;
+  color: white;
+}
+
+.text3 {
+  @apply mt-15 text-[50px] sm:text-[50px] md:text-[27px] lg:text-[33px] text-white font-bold;
+  -webkit-text-stroke: 1px black;
+  color: white;
+}
+
+.text4 {
+  @apply mt-14 text-[50px] sm:text-[50px] md:text-[30px] lg:text-[35px] text-white font-bold;
+  -webkit-text-stroke: 1px black;
+  color: white;
+}
+
+.bground{
+    @apply bg-cover bg-center h-48 rounded-lg hover:scale-105  transition-all duration-300 border-2 border-black rounded-lg
+}
+.bground {
+  @apply bg-cover bg-center h-48 rounded-lg transition-all duration-300 ;
+}
+
+.bground:hover {
+  @apply scale-105;
+  box-shadow: 0 0 5px 5px rgba(25, 255, 29, 0.875);
+}
