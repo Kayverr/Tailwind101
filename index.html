@@ -1,36 +1,86 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="/src/output.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personal Profile</title>
+  <link rel="stylesheet" href="/src/output.css">
 </head>
-<body>
-    <main class="p-10 md:m-5 sm:rounded-2xl md:rounded-2xl lg:rounded-3xl bg-gradient-to-r from-green-700 to-gray-800 md:m-20 md:p-10">
-        <section class="md:rounded-full lg:flex lg:gap-5">
-            <article class="hidden xl:block">
-                <img src="/src/img/pixel.jpg" class=" lg:flec-col rounded-full w-3xl h-3xl border-4 border-green-500" alt="profile picture">
-            </article>
-
-            <article  class="text-center">
-                <div class="lg:flex lg:flex-col lg:items-center lg:gap-2 mb-5 lg:text-3xl">
-                    <p  class="font-sans text-white font-light">Hi There!</p>
-                    <h2 class="font-sans text-green-500"> Kyle Cedrick A Ferrer</h2>
-                    <small class="font-sans text-white italic">Student /Gamer/ Reservist</small>
-                </div>
-
-                <div class="font-serif font-family:Times New Roman text-justify text-white text-sm/ indent-8">
-                    <p class="md:text-xl" >I’m a dedicated student who loves exploring new knowledge and pushing my limits. 
-                Outside of the classroom, I’m an avid gamer, enjoying both the challenge and the thrill of strategy and teamwork.
-                I also take pride in serving as a reservist, where I balance <a class=" underline decoration-2 underline-offset-3">discipline, responsibility, and camaraderie</a> with my academic and personal life.
-                These roles together shape who I am driven, adaptable, and always ready for the next challenge.</p>
-                </div> 
-            </article>
+<body class="bg-gray-900">
+  <main class="p-10 md:m-20 rounded-2xl lg:rounded-3xl bg-gradient-to-r from-green-700 to-gray-800">
+    
+    <section class="flex flex-col lg:flex-row lg:items-center lg:gap-5">
+      
+      <article class="hidden xl:block">
+        <img 
+          src="/src/img/pixel.jpg" 
+          alt="profile picture" 
+          class="rounded-full w-64 h-64 border-4 border-green-300 object-cover"
+        >
+      </article>
+      <article class="text-center lg:text-left text-white">
         
-        </section>
-        
-    </main>
+        <div class="lg:flex lg:flex-col lg:items-start lg:gap-2 mb-5 lg:text-3xl">
+          <p class="font-sans font-light">Hi There!</p>
+          <h2 class="font-sans text-green-400 font-semibold">Kyle Cedrick A. Ferrer</h2>
+          <small class="font-sans italic">Student / Gamer / Reservist</small>
+        </div>
+
+        <div class="font-serif text-justify text-sm md:text-xl indent-8">
+          <p>
+            I’m a dedicated student who loves exploring new knowledge and pushing my limits. 
+            Outside of the classroom, I’m an avid gamer, enjoying both the challenge and the thrill of strategy and teamwork.
+            I also take pride in serving as a reservist, where I balance 
+            <a href="#" class="underline decoration-2 underline-offset-4 text-green-300">discipline, responsibility, and camaraderie</a> 
+            with my academic and personal life. These roles together shape who I am driven, adaptable, and always ready for the next challenge.
+          </p>
+        </div> 
+
+      </article>
+    </section>
+
+    <section class="container bg gray-900 text-center mt-10 p-5 rounded-lg">
+      <h1 class="text-center mb-3">Places I want to Go</h1>
+      <article class="grid grid-cols-1 sm:grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-3">
+
+        <div class="bg-[url('img/kyoto.jpg')] bg-cover bg-center h-48 rounded-lg">
+          <h1 class="mt-14 text-[50px] sm:text-[50px] md:text-[30px] lg:text-[40px] text-white font-bold [text-stroke:2px_black]">KYOTO</h1>
+        </div>
+        <div class="bg-[url('img/Nagano.jpg')] bg-cover bg-center h-48 rounded-lg">
+          <h1 class="mt-14 text-[50px] sm:text-[50px] md:text-[30px] lg:text-[40px] text-white font-bold [text-stroke:2px_black]">NAGANO</h1>
+        </div>
+        <div class="bg-[url('img/Nara.jpg')] bg-cover bg-center h-48 rounded-lg">
+          <h1 class="mt-14 text-[50px] sm:text-[50px] md:text-[30px] lg:text-[40px] text-white font-bold [text-stroke:2px_black]">NARA</h1>
+        </div>
+        <div class="bg-[url('img/shibuya.jpg')] bg-cover bg-center h-48 rounded-lg">
+          <h1 class="mt-14 text-[50px] sm:text-[50px] md:text-[30px] lg:text-[40px] text-white font-bold [text-stroke:2px_black]">SHIBUYA</h1>
+        </div>
+        <div class="bg-[url('img/shinjuku.jpg')] bg-cover bg-center h-48 rounded-lg">
+          <h1 class="mt-14 text-[50px] sm:text-[50px] md:text-[30px] lg:text-[40px] text-white font-bold [text-stroke:2px_black]">SHINJUKU</h1>
+        </div>
+        <div class="bg-[url('img/tokyo.jpg')] bg-cover bg-center h-48 rounded-lg">
+          <h1 class="mt-14 text-[50px] sm:text-[50px] md:text-[30px] lg:text-[40px] text-white font-bold [text-stroke:2px_black]">TOKYO</h1>
+        </div>
+        <div class="bg-[url('img/Yotsuya.jpg')] bg-cover bg-center h-48 rounded-lg">
+          <h1 class="mt-14 text-[50px] sm:text-[50px] md:text-[30px] lg:text-[40px] text-white font-bold [text-stroke:2px_black]">YOTSUYA</h1>
+        </div>
+        <div class="bg-[url('img/hakone.jpg')] bg-cover bg-center h-48 rounded-lg">
+          <h1 class="mt-14 text-[50px] sm:text-[50px] md:text-[30px] lg:text-[40px] text-white font-bold [text-stroke:2px_black]">HAKONE</h1>
+        </div>
+        <div class="bg-[url('img/Hiroshima.jpg')] bg-cover bg-center h-48 rounded-lg">
+          <h1 class="mt-14 text-[50px] sm:text-[50px] md:text-[30px] lg:text-[30px] text-white font-bold [text-stroke:2px_black] ">HIROSHIMA</h1>
+        </div>
+        <div class="bg-[url('img/Takayama.jpg')] bg-cover bg-center h-48 rounded-lg">
+          <h1 class="mt-14 text-[50px] sm:text-[50px] md:text-[30px] lg:text-[35px] text-white font-bold [text-stroke:2px_black]">TAKAYAMA</h1>
+        </div>
+        <div class="bg-[url('img/Mountfuji.jpg')] bg-cover bg-center h-48 rounded-lg">
+          <h1 class="mt-14 text-[50px] sm:text-[50px] md:text-[30px] lg:text-[30px] text-white font-bold [text-stroke:2px_black]">MOUNT FUJI</h1>
+        </div>
+        <div class="bg-[url('img/Okinawa.jpg')] bg-cover bg-center h-48 rounded-lg">
+          <h1 class="mt-14 text-[50px] sm:text-[50px] md:text-[30px] lg:text-[35px] text-white font-bold [text-stroke:2px_black]">OKINAWA</h1>
+        </div>
+      </article>
+    </section>
+  </main>
 </body>
-
 </html>
